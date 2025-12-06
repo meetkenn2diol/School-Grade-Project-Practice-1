@@ -1,0 +1,19 @@
+steps
+
+create an array for the objects
+
+write a function that iterates through the array{
+
+iterate through the array
+
+retrieve the score
+
+check if the score is up to 50, 60, or 70
+
+create a new property in that array that stores the grade
+
+allocate the grade to the object
+
+}
+
+create how to activate the function.
